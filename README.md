@@ -3,7 +3,7 @@
 ## How to use
 
 ```ruby
-ruby run.rb {dayX} {partX} !{optionInputFile}
+ruby run.rb {dayX} {partX} !{optionInputFile by default it reads input_1.txt}
 
 # example: running day 1 part 1
 ruby run.rb 1 1 

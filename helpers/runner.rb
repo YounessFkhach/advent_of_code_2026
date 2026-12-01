@@ -6,13 +6,13 @@ class Runner
     @day = day
     @part = part
     @input = input
-    @day = day_instance
+    @day_instance = day_instance
   end
 
   def run
     puts "Started Day ##{@day} Part ##{@part}..."
     result = timed do
-      @day.run
+      @day_instance.run
     end
 
     puts "Done in #{@duration} seconds"

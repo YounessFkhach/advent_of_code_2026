@@ -16,8 +16,11 @@ class Runner
     end
 
     puts "Done in #{@duration} seconds"
+
+    return unless result
+
     puts '=' * 20
-    puts "Result: #{result}"
+    puts "Result: #{result.to_s.bold}"
   end
 
   def day_instance

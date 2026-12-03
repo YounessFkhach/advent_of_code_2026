@@ -37,7 +37,6 @@ module Day3
 
       for_each do |line|
         process(line)
-
         @x += 1
       end
 
@@ -52,6 +51,7 @@ module Day3
         find_squares(y)
         index_point(y)
       end
+      print "\n"
     end
 
     def index_point(y)

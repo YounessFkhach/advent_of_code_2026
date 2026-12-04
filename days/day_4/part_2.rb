@@ -36,7 +36,7 @@ module Day4
         #   `rrgbrrgbr` mapping                    => { r: [0, 1, 4, 5], g: [2, 6], b: [7]}
         #   `rrgbrrgbr` relative mapping of mod(3) => { r: [0, 1, 1, 2], g: [2, 0], b: [1]} => multiple conflicts on positions 0, 1, 2
         #   `rrgbrrgbr` relative mapping of mod(4) => { r: [0, 1, 0, 1], g: [2, 2], b: [3]} => no conflict => success
-        match = relative_mapping.all? do |char, _positions|
+        match = relative_mapping.all? do |char, relative_positions|
           relative_positions.all? do |relative_position|
             char_can_be_stampped?(char, relative_position) &&
               char_can_be_stampped_alone?(char, relative_mapping)

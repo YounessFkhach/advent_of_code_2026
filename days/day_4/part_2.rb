@@ -22,8 +22,9 @@ module Day4
 
       # the stamp cannot be smaller than the size of all the charachters we have
       # so we start from taht, until we hit the line size
+      # we use that numebr to create a stamp/chunk on that size
       (mapping.keys.size..@line.size).each do |size|
-        # we create a relative mapping based on the size of our map
+        # we create a relative mapping based on the size of our chunk
         # { "r": [0, 2], b: [3] ..}
         relative_mapping = mapping.map do |char, positions|
           [char, positions.map { |pos| pos.modulo(size) }]

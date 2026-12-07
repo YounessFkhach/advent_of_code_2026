@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module Day10
-  class Part1 < ::DayChallenge
+  class Part2 < ::DayChallenge
     def run
       for_each do |line|
         puts line

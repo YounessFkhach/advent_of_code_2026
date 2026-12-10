@@ -22,6 +22,7 @@ module Day8
       result = []
       (1..length).each do |position|
         result << Generator2.new(seed).back_track(start + position - 1 - seed.size)
+        puts '-----------'
       end
 
       result.join('')
@@ -40,16 +41,8 @@ module Day8
       @seed = seed
     end
 
-    def generate(size, step = 0)
-      @text += @text[step..(step + step)].reverse
-      puts "Step #{step} | #{@text}"
-
-      generate(size, step + 1) unless @text.size >= size
-
-      @text
-    end
-
     def back_track(position)
+      puts "Positiong: #{position}"
       # if we are in the negative, that means we finised our 1+2+3...+n, and all is left is to ready the original seed
       return @seed[position + @seed.size - 1] if position < 0
 
